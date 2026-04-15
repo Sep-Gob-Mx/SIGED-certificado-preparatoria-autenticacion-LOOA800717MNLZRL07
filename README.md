@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LOOA800717MNLZRL07
+LOOA800717MNLZRL07
